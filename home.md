@@ -1,1 +1,1 @@
-Go to Notes[notes]
+Go to Notes[Notes.md]
