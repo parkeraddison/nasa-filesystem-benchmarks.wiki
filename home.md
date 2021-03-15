@@ -1,1 +1,1 @@
-[[_TOC_]]
+Go to Notes[notes]
