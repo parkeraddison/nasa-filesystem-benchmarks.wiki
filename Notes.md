@@ -737,3 +737,15 @@ Looks like the abort happens due to mpirun -- but the truth of the matter is *we
 > ###### [c1a4492](ssh///https://gitlab-ssh.nautilus.optiputer.net/30622/parkeraddison/filesystem-benchmarks/commit/c1a44925fbad444c7a84e054f828a0cb6e6c52a5)
 > "More minimal testing on Pleiades" | HEAD -> main | 2021-03-23
 
+###### 03/27
+
+Sweet, over the past few days I've been enable to replicate the segfault -- in other words, *IOR has been working fine as a PBS job!*
+
+Furthermore, I've gone ahead and cleaned up/commented the code *and ran it on the Lusture (/nobackup) filesystem!*
+
+It's working great :) It's a super minimal example to just confirm it works. I'll run a slightly larger example parameter sweep as a finish that code.
+
+
+> ###### [ae00408](ssh///https://gitlab-ssh.nautilus.optiputer.net/30622/parkeraddison/filesystem-benchmarks/commit/ae00408b88260dd35be000cb263c924ee09f16fa)
+> "Working IOR on Pleiades NFS and Lustre" | HEAD -> main | 2021-03-27
+
