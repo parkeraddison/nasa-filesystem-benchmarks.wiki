@@ -41,6 +41,7 @@
     - [IOR MPI job](#ior-mpi-job)
   - [Shared volume](#shared-volume)
   - [Node selection](#node-selection)
+- [PRP SeaweedFS](#prp-seaweedfs)
 
 <!-- vim-markdown-toc -->
 
@@ -1256,3 +1257,13 @@ Gotta figure that one out.
 
 > ###### e58ea08968662f03b607111cc865d149c4d4ea12
 > "IOR working on shared cephfs filesystem with node selection" | HEAD -> main | 2021-04-26
+
+## PRP SeaweedFS
+
+Dima mentioned there are some issues with CephFS at the moment and heavy usage is causing the OSDs to run out of memory and crash. In the meantime, he mentioned I can check out SeaweedFS.
+
+https://pacificresearchplatform.org/userdocs/storage/seaweedfs/
+
+
+> ###### ab474f1db0cedc44951f190a509d34a7194f1c76
+> "SeaweedFS volume" | HEAD -> main | 2021-04-27
