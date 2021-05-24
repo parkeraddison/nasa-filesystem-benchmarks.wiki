@@ -1547,3 +1547,6 @@ I don't have Docker on the nasmac, so I'm trying to get the Nautilus GitLab cont
 > ###### f60cd3d37d1a05c0f0642fb39e0d01943d6e9abb
 > "Use multiple stages for multiple images" | HEAD -> main | 2021-05-24
 
+> ###### ddb3cc2587ee8151dd88fa956d9d00a37c81a64f
+> "Prompt image build" | HEAD -> main | 2021-05-24
+
