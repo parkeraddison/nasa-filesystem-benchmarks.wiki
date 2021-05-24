@@ -1531,6 +1531,10 @@ env DARSHAN_ENABLE_NONMPI= LD_PRELOAD=/usr/local/lib/libdarshan.so python script
 > "A whole bunch of work on PRP; Want image registry" | HEAD -> main | 2021-05-24
 
 I don't have Docker on the nasmac, so I'm trying to get the Nautilus GitLab container registry working.
+
 > ###### 8996ea3de6bf558ab1d98fa7cb7148d941f9223d
 > "Update Darshan images" | HEAD -> main | 2021-05-24
+
+> ###### 0e13ee27b76f6091d5a37ee5e1816ad8bee1d0a0
+> "Fix file treated as command" | HEAD -> main | 2021-05-24
 
