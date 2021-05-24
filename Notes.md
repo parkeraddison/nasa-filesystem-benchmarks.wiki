@@ -1538,3 +1538,6 @@ I don't have Docker on the nasmac, so I'm trying to get the Nautilus GitLab cont
 > ###### 0e13ee27b76f6091d5a37ee5e1816ad8bee1d0a0
 > "Fix file treated as command" | HEAD -> main | 2021-05-24
 
+> ###### 5f897c27c7be26ddbf1849af1515d89b044379e4
+> "Install python3" | HEAD -> main | 2021-05-24
+
