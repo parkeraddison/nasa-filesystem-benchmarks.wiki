@@ -1614,3 +1614,10 @@ Plotting a hist/bar of access sizes is easy enough. How about the timeline? Here
 > ###### 241c061caced2a176cd50628d9c4954a267152a8
 > "Fix PyDarshan installation" | HEAD -> main | 2021-05-25
 
+Here's the current WIP Python plotting implementation: https://github.com/darshan-hpc/darshan/blob/1ade6cc05c86b2bcab887bf8db96a24f920f6954/darshan-util/pydarshan/darshan/cli/summary.py
+
+###### 06/01
+
+> ###### 4af8366e93fbc8d6632858446a3d247f7204ee25
+> "Fix bash alias" | HEAD -> main | 2021-06-01
+
